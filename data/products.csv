@@ -1,0 +1,536 @@
+product_id,name,category,price,stock
+P0001,Remote Control Car,Toys,14.45,140
+P0002,Denim Jeans,Clothing,296.06,16
+P0003,Toy Drone,Toys,111.77,301
+P0004,Coffee Beans 1kg,Grocery,140.37,110
+P0005,Kettle Electric,Home and Kitchen,302.65,413
+P0006,Baseball Cap,Clothing,415.03,316
+P0007,Action Figure,Toys,386.98,40
+P0008,Kettle Electric,Home & Kitchen,82.99,181
+P0009,Wool Sweater,Clothing,267.99,125
+P0010,Running Shoes,Clothing,342.93,431
+P0011,Honey Jar,Grocery,34.95,467
+P0012,Sugar 1kg,Grocery,73.14,71
+P0013,Socks Pack,Clothing,182.26,70
+P0014,Puzzle 1000pcs,Toys,396.45,216
+P0015,Notebook A5,Stationery,340.77,58
+P0016,Desk Lamp LED,ELECTRONICS,218.5,232
+P0017,Desk Lamp LED,Electronics,421.14,259
+P0018,Non-stick Pan,Home and Kitchen,300.26,250
+P0019,HDMI Adapter,Electronic,439.24,484
+P0020,Bookshelf,Furniture,330.55,484
+P0021,Filing Cabinet,Furniture,357.04,204
+P0022,HDMI Adapter,electronics,113.89,
+P0023,Building Blocks Set,toys,116.0,463
+P0024,Bookshelf,Furniture,362.22,451
+P0025,Standing Desk,Furniture,50.26,220
+P0026,Remote Control Car,Toys,32.18,372
+P0027,Green Tea Box,Grocery,212.09,142
+P0028,Blender 600W,Home & Kitchen,27.18,276
+P0029,Wardrobe,Furniture,243.84,-109
+P0030,Honey Jar,Grocery,463.4,401
+P0031,Leather Belt,Clothing,79.08,151
+P0032,Notebook A5,Stationery,26.96,244
+P0033,Bluetooth Speaker,Electronics,36.11,34
+P0034,Office Chair,Furniture,310.44,214
+P0035,Plush Teddy Bear,Toy,120.86,202
+P0036,Wireless Mouse,Electronics,230.22,288
+P0037,Ballpoint Pen Pack,Stationery,439.87,189
+P0038,Non-stick Pan,Home & Kitchen,334.59,283
+P0039,USB-C Cable,Electronics,371.71,79
+P0040,Board Game,Toys,253.68,128
+P0041,Notebook A5,Stationary,3.76,394
+P0042,Cotton T-Shirt,Clothing,57.7,483
+P0043,Wool Sweater,Clothing,216.02,21
+P0044,Stapler,stationery,341.66,341
+P0045,Filing Cabinet,Furniture,432.56,499
+P0046,Binder Clips,Stationery,401.5,442
+P0047,Olive Oil 1L,Grocery,429.57,113
+P0048,Cutting Board,Home & Kitchen,113.01,337
+P0049,Printer Paper A4,Stationery,321.45,204
+P0050,Sticky Notes,stationery,291.12,135
+P0051,Denim Jeans,Clothing,193.82,295
+P0052,Cutting Board,Home & Kitchen,183.37,35
+P0053,Desk Lamp LED,Electronics,254.54,341
+P0054,Canned Tomatoes,Grocery,339.29,462
+P0055,Highlighter Set,Stationery,106.66,402
+P0056,Bar Stool,Furniture,397.27,491
+P0057,Plush Teddy Bear,Toys,48.5,487
+P0058,Wireless Mouse,Electronics,123.92,243
+P0059,Running Shoes,Clothing,359.73,-196
+P0060,Blender 600W,Home & Kitchen,389.64,112
+P0061,Standing Desk,Furniture,229.31,410
+P0062,Storage Containers,Home & Kitchen,307.09,368
+P0063,Bar Stool,Furniture,226.12,384
+P0064,Action Figure,Toys,138.74,39
+P0065,Bluetooth Speaker,Electronics,77.1,196
+P0066,Leather Belt,Clothing,209.05,105
+P0067,Laptop Stand,Electronics,191.42,3
+P0068,Knife Set,Home & Kitchen,270.02,376
+P0069,Sugar 1kg,Grocery,16.44,172
+P0070,Office Chair,Furniture,,303
+P0071,Green Tea Box,Grocery,27.03,194
+P0072,Binder Clips,Stationery,127.62,41
+P0073,Standing Desk,Furniture,391.04,333
+P0074,Filing Cabinet,Furniture,64.85,342
+P0075,Denim Jeans,Clothing,389.33,
+P0076,Binder Clips,Stationery,199.52,366
+P0077,Board Game,Toys,425.44,307
+P0078,Socks Pack,Clothing,331.43,35
+P0079,Wireless Keyboard,Electronics,480.46,325
+P0080,Baseball Cap,Clothing,308.71,470
+P0081,Printer Paper A4,Stationery,426.14,425
+P0082,Socks Pack,Clothing,169.52,253
+P0083,Highlighter Set,Stationery,440.39,359
+P0084,Wardrobe,Furniture,245.3,388
+P0085,USB-C Cable,Electronics,148.52,207
+P0086,Winter Jacket,Clothing,213.89,381
+P0087,Standing Desk,Furnitures,361.19,161
+P0088,Card Game Deck,Toys,139.69,301
+P0089,Sofa 2-Seater,Furniture,115.28,91
+P0090,Phone Charger,Electronic,147.47,
+P0091,Whiteboard Marker,Stationery,240.39,174
+P0092,Blender 600W,Home & Kitchen,201.54,37
+P0093,Ballpoint Pen Pack,Stationery,496.96,60
+P0094,Knife Set,Home & Kitchen,226.35,226
+P0095,Laptop Stand,Electronics,480.12,50
+P0096,Filing Cabinet,Furniture,88.55,38
+P0097,HDMI Adapter,Electronics,145.47,144
+P0098,Cutting Board,Home & Kitchen,213.71,278
+P0099,Bluetooth Speaker,Electronics,396.72,304
+P0100,Board Game,Toys,350.46,482
+P0101,Coffee Beans 1kg,Grocerry,302.64,13
+P0102,Vacuum Cleaner,Home & Kitchen,288.96,390
+P0103,Wardrobe,Furniture,318.11,251
+P0104,Bluetooth Speaker,Electronics,166.23,355
+P0105,Webcam HD,Electronics,45.84,129
+P0106,Phone Charger,Electronics,232.05,27
+P0107,Non-stick Pan,Home and Kitchen,103.36,281
+P0108,Action Figure,Toys,355.46,159
+P0109,Webcam HD,Electronics,473.63,331
+P0110,Binder Clips,Stationery,417.68,241
+P0111,Wool Sweater,Clothing,432.28,141
+P0112,Notebook A5,Stationery,142.84,152
+P0113,Sugar 1kg,Grocery,173.86,282
+P0114,Action Figure,Toys,286.75,119
+P0115,Knife Set,Home & Kitchen,194.26,339
+P0116,Coffee Table,Furniture,435.1,-447
+P0117,Wardrobe,Furniture,435.71,496
+P0118,Toy Drone,Toys,325.61,436
+P0119,Card Game Deck,Toys,436.44,18
+P0120,Standing Desk,Furniture,218.11,50
+P0121,Notebook A5,Stationary,24.89,407
+P0122,Wool Sweater,Clothing,86.64,40
+P0123,Wool Sweater,Clothing,117.62,
+P0124,Storage Containers,Home & Kitchen,450.79,346
+P0125,Binder Clips,Stationery,345.77,233
+P0126,Wardrobe,Furniture,286.81,
+P0127,Knife Set,Home & Kitchen,138.68,289
+P0128,Card Game Deck,Toys,416.74,462
+P0129,Action Figure,Toys,311.19,347
+P0130,Wireless Mouse,ELECTRONICS,155.84,225
+P0131,Toy Drone,Toys,89.46,67
+P0132,Sticky Notes,Stationery,129.96,422
+P0133,Blender 600W,Home & Kitchen,235.22,38
+P0134,Kettle Electric,home&kitchen,46.96,202
+P0135,Binder Clips,Stationery,411.55,481
+P0136,Winter Jacket,Clothing,457.79,113
+P0137,Toy Drone,Toys,60.09,23
+P0138,Wool Sweater,Clothing,195.54,189
+P0139,Puzzle 1000pcs,toys,442.93,335
+P0140,Plush Teddy Bear,Toys,110.19,227
+P0141,Winter Jacket,Clothing,32.14,141
+P0142,Action Figure,Toys,321.56,305
+P0143,Cutting Board,Home & Kitchen,36.16,391
+P0144,Ceramic Mug Set,Home & Kitchen,394.73,305
+P0145,Wireless Mouse,Electronics,67.63,183
+P0146,Bluetooth Speaker,Electronics,371.37,269
+P0147,Webcam HD,Electronics,252.9,484
+P0148,Whiteboard Marker,Stationary,322.37,15
+P0149,Card Game Deck,Toys,38.59,41
+P0150,Winter Jacket,Clothing,191.68,305
+P0151,Remote Control Car,Toys,426.68,333
+P0152,Wardrobe,Furniture,170.78,232
+P0153,Printer Paper A4,Stationery,476.88,351
+P0154,Power Bank 10000mAh,ELECTRONICS,406.25,284
+P0155,Knife Set,Home and Kitchen,434.3,369
+P0156,Bookshelf,Furniture,329.04,114
+P0157,Stapler,Stationery,403.99,432
+P0158,Cotton T-Shirt,Clothing,305.27,336
+P0159,Printer Paper A4,Stationery,176.8,92
+P0160,Building Blocks Set,Toys,47.69,271
+P0161,Plush Teddy Bear,Toys,388.85,290
+P0162,USB-C Cable,Electronics,137.5,338
+P0163,Denim Jeans,Clothing,173.89,56
+P0164,HDMI Adapter,electronics,198.83,306
+P0165,Highlighter Set,Stationery,165.39,3
+P0166,Coffee Table,Furniture,37.88,441
+P0167,Binder Clips,Stationery,287.54,363
+P0168,Bar Stool,Furniture,416.34,470
+P0169,Rice 5kg,Grocery,199.08,158
+P0170,Remote Control Car,Toys,266.23,99
+P0171,Ceramic Mug Set,Home & Kitchen,119.65,74
+P0172,Bluetooth Speaker,Electronics,475.73,321
+P0173,Winter Jacket,Clothing,432.38,321
+P0174,Vacuum Cleaner,Home & Kitchen,296.52,180
+P0175,Vacuum Cleaner,Home & Kitchen,40.2,442
+P0176,Cotton T-Shirt,Clothing,225.96,414
+P0177,Webcam HD,Electronics,53.53,460
+P0178,HDMI Adapter,Electronics,354.39,224
+P0179,Canned Tomatoes,Grocery,387.67,347
+P0180,Phone Charger,Electronics,339.82,145
+P0181,Coffee Table,furniture,42.58,339
+P0182,Standing Desk,Furniture,156.16,192
+P0183,Remote Control Car,Toys,,216
+P0184,Whiteboard Marker,Stationery,97.61,70
+P0185,Cotton T-Shirt,Clothing,331.63,448
+P0186,Ceramic Mug Set,Home & Kitchen,361.14,22
+P0187,Whiteboard Marker,Stationery,118.52,122
+P0188,Whiteboard Marker,Stationery,231.91,144
+P0189,Bookshelf,Furniture,436.74,26
+P0190,Blender 600W,Home & Kitchen,143.95,390
+P0191,HDMI Adapter,Electronics,,452
+P0192,Wardrobe,Furniture,497.26,191
+P0193,Sticky Notes,Stationery,70.51,146
+P0194,Sugar 1kg,groceries,308.43,463
+P0195,Socks Pack,Clothing,57.36,147
+P0196,Leather Belt,Clothing,33.27,
+P0197,Running Shoes,Clothing,359.83,149
+P0198,Remote Control Car,Toy,262.69,184
+P0199,Wireless Keyboard,Electronics,436.91,-22
+P0200,Blender 600W,Home & Kitchen,173.7,375
+P0201,Office Chair,Furniture,177.43,173
+P0202,Card Game Deck,Toy,316.59,415
+P0203,HDMI Adapter,Electronics,443.11,161
+P0204,Notebook A5,Stationery,377.13,97
+P0205,Ballpoint Pen Pack,Stationery,400.06,223
+P0206,Bar Stool,Furniture,346.64,188
+P0207,Wireless Keyboard,Electronics,302.01,421
+P0208,Highlighter Set,Stationery,224.06,367
+P0209,Kettle Electric,Home & Kitchen,308.19,222
+P0210,Toy Drone,Toys,182.92,
+P0211,Storage Containers,Home & Kitchen,19.32,34
+P0212,Laptop Stand,Electronics,78.4,230
+P0213,Winter Jacket,Clothing,200.21,
+P0214,Bar Stool,Furniture,259.83,467
+P0215,Baseball Cap,Clothing,347.59,251
+P0216,Card Game Deck,Toys,498.63,414
+P0217,Phone Charger,Electronics,271.99,456
+P0218,Coffee Table,Furniture,255.35,62
+P0219,Printer Paper A4,Stationery,234.76,282
+P0220,Canned Tomatoes,Grocery,385.03,421
+P0221,Coffee Beans 1kg,Grocery,65.9,424
+P0222,Olive Oil 1L,Grocery,416.02,265
+P0223,Highlighter Set,Stationery,423.26,128
+P0224,Denim Jeans,Clothing,252.27,86
+P0225,Winter Jacket,Clothing,421.57,288
+P0226,Stapler,Stationery,,213
+P0227,Board Game,Toys,242.5,412
+P0228,Bar Stool,Furniture,208.97,237
+P0229,Plush Teddy Bear,Toys,487.73,66
+P0230,Desk Lamp LED,ELECTRONICS,225.89,72
+P0231,Ceramic Mug Set,Home & Kitchen,407.1,478
+P0232,Leather Belt,Clothing,250.37,157
+P0233,Filing Cabinet,furniture,292.5,24
+P0234,Notebook A5,Stationary,423.88,220
+P0235,Olive Oil 1L,Grocery,285.99,99
+P0236,Baseball Cap,Clothing,413.0,319
+P0237,Kettle Electric,Home & Kitchen,279.79,187
+P0238,Wireless Mouse,Electronics,70.23,170
+P0239,Coffee Table,Furniture,465.81,163
+P0240,Whiteboard Marker,Stationery,,153
+P0241,Honey Jar,Grocery,398.77,371
+P0242,Action Figure,Toys,361.25,298
+P0243,Green Tea Box,Grocerry,411.18,
+P0244,Binder Clips,Stationery,77.4,353
+P0245,Non-stick Pan,Home & Kitchen,353.47,265
+P0246,Sticky Notes,Stationery,230.9,272
+P0247,Board Game,Toys,305.81,98
+P0248,Highlighter Set,Stationery,353.03,353
+P0249,Vacuum Cleaner,Home & Kitchen,145.31,293
+P0250,Ceramic Mug Set,Home & Kitchen,146.64,147
+P0251,Card Game Deck,Toys,108.56,423
+P0252,Running Shoes,Clothing,122.73,342
+P0253,Whiteboard Marker,stationery,52.06,394
+P0254,Sugar 1kg,Grocery,325.96,387
+P0255,Laptop Stand,Electronics,117.64,378
+P0256,Ceramic Mug Set,Home & Kitchen,467.08,18
+P0257,Vacuum Cleaner,Home & Kitchen,438.61,4
+P0258,Sugar 1kg,Grocery,444.84,68
+P0259,Bar Stool,Furniture,324.84,367
+P0260,Cutting Board,Home & Kitchen,89.39,438
+P0261,Rice 5kg,Grocery,94.01,
+P0262,Pasta 500g,Grocery,224.46,-136
+P0263,Plush Teddy Bear,Toys,346.99,31
+P0264,Board Game,Toys,345.75,327
+P0265,Bar Stool,Furniture,78.28,382
+P0266,Cutting Board,Home & Kitchen,381.4,348
+P0267,Plush Teddy Bear,Toy,40.89,288
+P0268,Coffee Table,Furniture,427.52,226
+P0269,Olive Oil 1L,Grocery,227.8,262
+P0270,Notebook A5,Stationery,199.17,418
+P0271,Phone Charger,Electronics,497.06,478
+P0272,Bookshelf,Furniture,383.37,500
+P0273,Canned Tomatoes,Grocery,189.06,349
+P0274,Bluetooth Speaker,Electronics,496.43,-201
+P0275,Desk Lamp LED,Electronics,232.57,368
+P0276,Sticky Notes,Stationery,139.26,
+P0277,Toy Drone,Toys,,479
+P0278,Webcam HD,Electronics,299.69,360
+P0279,Running Shoes,Clothing ,377.67,397
+P0280,Winter Jacket,Clothing,289.57,395
+P0281,Action Figure,Toy,207.94,140
+P0282,Sugar 1kg,Grocery,25.34,176
+P0283,Canned Tomatoes,Grocery,76.3,192
+P0284,Ceramic Mug Set,Home and Kitchen,403.27,468
+P0285,Sofa 2-Seater,furniture,103.25,331
+P0286,Office Chair,Furniture,,344
+P0287,Running Shoes,Clothing,240.73,445
+P0288,Standing Desk,Furniture,373.94,386
+P0289,Coffee Table,Furniture,388.2,194
+P0290,Sugar 1kg,Grocery,51.1,369
+P0291,Olive Oil 1L,Grocery,,113
+P0292,Toy Drone,Toys,149.0,100
+P0293,Plush Teddy Bear,Toys,130.14,420
+P0294,Plush Teddy Bear,Toys,86.28,368
+P0295,Phone Charger,Electronics,18.83,433
+P0296,Standing Desk,Furniture,354.16,4
+P0297,Leather Belt,Clothing ,330.31,
+P0298,Board Game,Toy,268.79,146
+P0299,USB-C Cable,Electronics,263.13,123
+P0300,Rice 5kg,Grocery,187.77,207
+P0301,Blender 600W,Home & Kitchen,,439
+P0302,Olive Oil 1L,Grocery,319.09,359
+P0303,Denim Jeans,Clothing,447.6,470
+P0304,Notebook A5,Stationery,462.22,350
+P0305,Kettle Electric,Home & Kitchen,9.79,106
+P0306,Desk Lamp LED,Electronics,82.89,123
+P0307,Green Tea Box,Grocery,395.66,352
+P0308,Pasta 500g,Grocery,419.65,174
+P0309,Notebook A5,Stationery,317.78,401
+P0310,Green Tea Box,Grocery,340.48,338
+P0311,USB-C Cable,Electronics,135.44,194
+P0312,USB-C Cable,Electronics,4.58,157
+P0313,Sugar 1kg,Grocery,,262
+P0314,Winter Jacket,Clothing,432.12,6
+P0315,Bookshelf,furniture,343.28,86
+P0316,Binder Clips,Stationary,151.27,400
+P0317,Running Shoes,Clothing,230.01,69
+P0318,Kettle Electric,Home & Kitchen,221.22,220
+P0319,Stapler,Stationery,240.54,90
+P0320,Pasta 500g,Grocery,164.28,143
+P0321,Wool Sweater,Clothing ,341.48,281
+P0322,Ballpoint Pen Pack,Stationery,409.83,407
+P0323,Sticky Notes,Stationery,358.18,404
+P0324,Socks Pack,Clothing,272.73,404
+P0325,USB-C Cable,Electronics,384.93,336
+P0326,Toy Drone,Toys,483.46,
+P0327,Stapler,Stationery,256.31,265
+P0328,Green Tea Box,Grocery,173.78,12
+P0329,Ceramic Mug Set,Home & Kitchen,175.46,175
+P0330,Sugar 1kg,Grocerry,160.81,153
+P0331,Puzzle 1000pcs,Toys,465.09,379
+P0332,Pasta 500g,Grocery,399.27,322
+P0333,Running Shoes,Clothing,225.88,219
+P0334,Blender 600W,Home & Kitchen,289.51,409
+P0335,Whiteboard Marker,Stationery,264.79,327
+P0336,Whiteboard Marker,Stationery,309.44,416
+P0337,Puzzle 1000pcs,Toys,157.96,122
+P0338,Green Tea Box,Grocery,288.24,216
+P0339,Bookshelf,Furniture,245.83,71
+P0340,Webcam HD,Electronics,69.98,417
+P0341,Canned Tomatoes,Grocery,355.64,
+P0342,Cutting Board,Home & Kitchen,147.45,140
+P0343,Storage Containers,Home & Kitchen,275.75,57
+P0344,Cotton T-Shirt,Clothing,380.47,225
+P0345,Cutting Board,Home & Kitchen,150.25,16
+P0346,HDMI Adapter,Electronics,106.51,377
+P0347,Bookshelf,Furniture,392.84,416
+P0348,Wool Sweater,Clothing,163.17,360
+P0349,Remote Control Car,Toys,69.51,384
+P0350,Bookshelf,Furniture,126.33,364
+P0351,Sofa 2-Seater,Furniture,314.64,192
+P0352,Baseball Cap,Clothing,347.95,-449
+P0353,Blender 600W,Home & Kitchen,365.99,234
+P0354,Pasta 500g,Grocery,484.12,422
+P0355,Wool Sweater,Clothing,283.93,248
+P0356,Card Game Deck,Toys,10.1,
+P0357,Pasta 500g,Grocerry,497.85,465
+P0358,Power Bank 10000mAh,Electronics,126.68,190
+P0359,Action Figure,Toys,,46
+P0360,Bar Stool,Furniture,6.61,356
+P0361,Rice 5kg,Grocery,116.01,45
+P0362,Wardrobe,Furniture,387.17,385
+P0363,Cotton T-Shirt,Clothing,305.93,84
+P0364,Sugar 1kg,Grocery,430.25,44
+P0365,Binder Clips,Stationery,158.61,71
+P0366,Board Game,Toy,389.92,353
+P0367,Wardrobe,Furniture,149.17,27
+P0368,Bar Stool,Furniture,319.76,36
+P0369,Wardrobe,Furniture,430.68,291
+P0370,Blender 600W,Home & Kitchen,,34
+P0371,Baseball Cap,Clothing,315.02,256
+P0372,Wool Sweater,Clothing,140.17,158
+P0373,Denim Jeans,Clothing,156.45,223
+P0374,Rice 5kg,Grocerry,227.77,311
+P0375,Puzzle 1000pcs,Toys,351.34,83
+P0376,Sticky Notes,Stationery,187.18,383
+P0377,Power Bank 10000mAh,Electronics,403.93,139
+P0378,Sugar 1kg,Grocery,256.36,28
+P0379,Laptop Stand,Electronics,337.7,59
+P0380,Office Chair,Furniture,236.93,196
+P0381,Knife Set,Home & Kitchen,113.8,127
+P0382,Ballpoint Pen Pack,Stationery,252.01,461
+P0383,Webcam HD,Electronics,433.27,-396
+P0384,Sofa 2-Seater,Furniture,282.77,155
+P0385,Cutting Board,Home & Kitchen,366.76,
+P0386,Olive Oil 1L,Grocery,118.02,
+P0387,Notebook A5,Stationery,379.94,192
+P0388,Wardrobe,Furniture,247.02,30
+P0389,Wardrobe,Furniture,351.01,190
+P0390,Toy Drone,Toy,39.26,290
+P0391,Binder Clips,Stationery,350.95,376
+P0392,Standing Desk,Furniture,79.38,84
+P0393,Cutting Board,Home & Kitchen,227.04,237
+P0394,Non-stick Pan,Home & Kitchen,109.07,438
+P0395,Cotton T-Shirt,Clothing,339.23,133
+P0396,Running Shoes,Clothing,49.16,
+P0397,Cutting Board,Home & Kitchen,67.09,421
+P0398,Baseball Cap,Clothing,458.87,38
+P0399,Power Bank 10000mAh,Electronics,63.01,482
+P0400,Sugar 1kg,Grocery,16.67,349
+P0401,Green Tea Box,Grocery,19.25,317
+P0402,Olive Oil 1L,Grocery,45.68,196
+P0403,Non-stick Pan,Home & Kitchen,494.71,400
+P0404,Winter Jacket,Clothing ,195.4,92
+P0405,Webcam HD,Electronics,265.65,392
+P0406,Sofa 2-Seater,Furniture,267.77,405
+P0407,Knife Set,Home & Kitchen,178.68,429
+P0408,Plush Teddy Bear,Toys,457.15,14
+P0409,Bar Stool,Furniture,271.97,89
+P0410,Leather Belt,Clothing,2.33,469
+P0411,Kettle Electric,Home & Kitchen,31.65,75
+P0412,Kettle Electric,Home & Kitchen,480.35,191
+P0413,Sticky Notes,Stationery,487.97,374
+P0414,Coffee Table,Furniture,113.16,301
+P0415,Office Chair,Furniture,474.49,485
+P0416,Coffee Table,Furniture,460.67,495
+P0417,Ballpoint Pen Pack,Stationery,120.51,163
+P0418,Plush Teddy Bear,Toys,224.41,135
+P0419,Building Blocks Set,Toys,25.97,224
+P0420,Coffee Beans 1kg,Grocery,273.91,51
+P0421,Bookshelf,Furniture,226.73,409
+P0422,Power Bank 10000mAh,Electronics,86.7,192
+P0423,Whiteboard Marker,Stationery,352.83,220
+P0424,Power Bank 10000mAh,Electronics,104.35,97
+P0425,Board Game,Toy,150.1,49
+P0426,Wireless Keyboard,Electronics,45.63,421
+P0427,Sofa 2-Seater,Furniture,488.56,242
+P0428,Board Game,Toys,47.38,278
+P0429,Desk Lamp LED,Electronics,220.98,134
+P0430,Remote Control Car,Toys,44.67,176
+P0431,Wireless Keyboard,Electronics,409.56,214
+P0432,Bar Stool,Furniture,150.82,202
+P0433,Ceramic Mug Set,Home & Kitchen,61.89,387
+P0434,Bookshelf,Furniture,23.24,40
+P0435,Vacuum Cleaner,Home & Kitchen,161.23,372
+P0436,Highlighter Set,Stationery,260.79,469
+P0437,Rice 5kg,Grocery,208.38,75
+P0438,Laptop Stand,Electronics,390.2,402
+P0439,Sugar 1kg,groceries,286.86,242
+P0440,Olive Oil 1L,Grocery,199.09,450
+P0441,Notebook A5,Stationery,170.25,406
+P0442,HDMI Adapter,Electronics,68.91,498
+P0443,Denim Jeans,Clothing,95.58,108
+P0444,Notebook A5,stationery,258.59,81
+P0445,Cotton T-Shirt,Clothing,88.51,448
+P0446,Stapler,Stationery,138.43,421
+P0447,Coffee Table,Furniture,245.41,228
+P0448,Sofa 2-Seater,Furniture,374.97,352
+P0449,Filing Cabinet,Furniture,324.39,346
+P0450,Non-stick Pan,Home & Kitchen,238.09,
+P0451,Highlighter Set,Stationery,356.93,363
+P0452,Stapler,Stationery,234.41,-346
+P0453,Plush Teddy Bear,Toys,281.6,304
+P0454,Printer Paper A4,Stationery,431.01,133
+P0455,Running Shoes,Clothing,450.03,412
+P0456,Office Chair,Furniture,328.38,151
+P0457,Action Figure,Toys,172.89,365
+P0458,Plush Teddy Bear,Toys,254.63,432
+P0459,Green Tea Box,Grocery,370.97,371
+P0460,Ballpoint Pen Pack,Stationery,112.67,114
+P0461,Highlighter Set,Stationery,232.94,60
+P0462,Webcam HD,Electronic,444.92,256
+P0463,Bookshelf,Furniture,496.18,175
+P0464,Sticky Notes,Stationery,389.9,249
+P0465,Honey Jar,Grocery,106.26,396
+P0466,Bluetooth Speaker,Electronics,308.0,-324
+P0467,Running Shoes,clothes,365.86,-486
+P0468,HDMI Adapter,Electronics,114.67,449
+P0469,Standing Desk,Furniture,412.26,152
+P0470,Green Tea Box,Grocery,172.67,461
+P0471,Knife Set,Home & Kitchen,11.51,114
+P0472,Standing Desk,Furniture,184.55,333
+P0473,Cotton T-Shirt,Clothing,297.76,
+P0474,Remote Control Car,toys,209.54,194
+P0475,Building Blocks Set,Toy,151.95,338
+P0476,Blender 600W,Home & Kitchen,256.76,316
+P0477,Vacuum Cleaner,Home & Kitchen,416.08,498
+P0478,Pasta 500g,Grocery,,246
+P0479,Storage Containers,Home & Kitchen,76.26,46
+P0480,Action Figure,Toys,229.45,500
+P0481,Desk Lamp LED,Electronics,181.38,346
+P0482,Wireless Mouse,Electronics,426.29,339
+P0483,Ballpoint Pen Pack,Stationery,187.56,175
+P0484,Sugar 1kg,Grocery,400.34,332
+P0485,Ceramic Mug Set,Home & Kitchen,53.64,466
+P0486,Coffee Beans 1kg,Grocery,306.45,441
+P0487,Rice 5kg,groceries,444.01,
+P0488,Cutting Board,Home & Kitchen,488.98,342
+P0489,Pasta 500g,Grocery,241.99,339
+P0490,Cotton T-Shirt,Clothing,7.79,478
+P0491,Webcam HD,Electronics,161.67,169
+P0492,Pasta 500g,Grocery,41.25,227
+P0493,Webcam HD,Electronic,,9
+P0494,Vacuum Cleaner,Home & Kitchen,445.27,287
+P0495,HDMI Adapter,Electronics,422.46,169
+P0496,Card Game Deck,Toys,,388
+P0497,Vacuum Cleaner,Home & Kitchen,274.74,191
+P0498,Toy Drone,Toys,55.26,312
+P0499,Cutting Board,Home & Kitchen,358.95,55
+P0500,Webcam HD,Electronics,229.77,301
+P0501,Phone Charger,Electronics,467.77,429
+P0502,Puzzle 1000pcs,Toy,365.78,65
+P0503,Canned Tomatoes,Grocery,489.78,468
+P0504,Whiteboard Marker,Stationery,402.78,70
+P0505,Plush Teddy Bear,Toys,356.5,478
+P0506,Plush Teddy Bear,Toys,460.74,67
+P0507,Plush Teddy Bear,Toys,355.75,389
+P0508,Honey Jar,Grocery,438.97,
+P0509,Office Chair,Furniture,335.78,102
+P0510,Office Chair,Furniture,345.91,151
+P0511,Running Shoes,Clothing,371.71,287
+P0512,Building Blocks Set,Toys,463.38,198
+P0513,Wireless Mouse,Electronics,372.34,103
+P0514,Plush Teddy Bear,Toys,378.03,279
+P0515,Green Tea Box,Grocery,491.75,38
+P0516,Honey Jar,Grocery,279.18,
+P0517,Green Tea Box,Grocery,21.88,475
+P0518,Board Game,Toys,246.28,293
+P0519,Standing Desk,Furniture,393.55,81
+P0520,Coffee Table,Furniture,166.86,150
+P0010,Running Shoes,Clothing,342.93,431
+P0118,Toy Drone,Toys,325.61,436
+P0355,Wool Sweater,Clothing,283.93,248
+P0457,Action Figure,Toys,172.89,365
+P0247,Board Game,Toys,305.81,98
+P0250,Ceramic Mug Set,Home & Kitchen,146.64,147
+P0041,Notebook A5,Stationary,3.76,394
+P0329,Ceramic Mug Set,Home & Kitchen,175.46,175
+P0391,Binder Clips,Stationery,350.95,376
+P0117,Wardrobe,Furniture,435.71,496
+P0396,Running Shoes,Clothing,49.16,
+P0263,Plush Teddy Bear,Toys,346.99,31
+P0290,Sugar 1kg,Grocery,51.1,369
+P0026,Remote Control Car,Toys,32.18,372
+P0384,Sofa 2-Seater,Furniture,282.77,155
